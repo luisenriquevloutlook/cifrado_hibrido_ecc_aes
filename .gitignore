@@ -1,0 +1,66 @@
+# Claves privadas - NUNCA subir al repositorio
+*.pem
+*_privada.pem
+*_private.pem
+privada.pem
+private.pem
+
+# Archivos cifrados
+*.cifrado
+*.enc
+*.encrypted
+
+# Archivos de prueba temporales
+archivo*.txt
+test_*.txt
+ejemplo*.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Entornos virtuales
+venv/
+ENV/
+env/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.temp
+~*
+
